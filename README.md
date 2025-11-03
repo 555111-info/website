@@ -1,5 +1,2 @@
-# website
-website for https://555111.info
-
-
-This one will be decommission once the github pages setup
+# API
+555111.info will provide API to do a few things. TBD
